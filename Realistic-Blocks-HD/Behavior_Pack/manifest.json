@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Realistic Blocks HD - Wildlife BP",
+    "description": "Wildlife behavior pack for Realistic Blocks HD",
+    "uuid": "d55a33c8-8e95-4f20-9b57-9e7ad9f41b10",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d55a33c8-8e95-4f20-9b57-9e7ad9f41b11",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
